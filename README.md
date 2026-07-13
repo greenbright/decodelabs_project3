@@ -1,2 +1,2 @@
 # decodelabs_project3
-I was able to answer questions and would help decision and insight from data using SQL query
+I particularly love writing SQL query,not because of just the language but i appreciate how some lines of codes will narrow big data down and isolate things of important attention. In SQL, questions are answered that gives insights to data and enable proper decision making ability,so beyond the codes, i see it as a business tool that helps decision making.Sql also makes creating  interactive dashboard flexible.
